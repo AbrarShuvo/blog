@@ -8,11 +8,12 @@ interface Props {
   type?: 'website' | 'article';
   noindex?: boolean;
   jsonLd?: Record<string, unknown>[];
+  canonical?: string;
 }
 
-const { title, description, image, type = 'website', noindex = false, jsonLd = [] } = Astro.props;
+const { title, description, image, type = 'website', noindex = false, jsonLd = [], canonical: canonicalProp } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const canonical = Astro.url.href;
+const canonical = canonicalProp ?? Astro.url.href;
 const ogImage = new URL(base.replace(/\/$/, '') + (image ?? '/og-cover.png'), Astro.site).toString();
 const siteName = 'Abrar Zamil — Notes';
 ---

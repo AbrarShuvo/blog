@@ -10,9 +10,9 @@ interface Props {
 }
 
 const { post, readingMinutes, related } = Astro.props;
-const { title, description, pubDate, updatedDate, tags, cover, portfolioLink } = post.data;
+const { title, description, pubDate, updatedDate, tags, cover, portfolioLink, canonical: frontmatterCanonical } = post.data;
 const base = import.meta.env.BASE_URL;
-const canonical = Astro.url.href;
+const canonical = frontmatterCanonical ?? Astro.url.href;
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const articleLd: Record<string, unknown> = {
@@ -44,7 +44,7 @@ const breadcrumbLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} image={cover} type="article" jsonLd={[articleLd, breadcrumbLd]}>
+<BaseLayout title={title} description={description} image={cover} type="article" jsonLd={[articleLd, breadcrumbLd]} canonical={canonical}>
   <div class="narrow">
     <nav class="crumbs rise" aria-label="Breadcrumb">
       <a href={`${base}`}>Home</a> / <a href={`${base}`}>Articles</a> / {title}
