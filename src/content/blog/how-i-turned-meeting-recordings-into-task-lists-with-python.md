@@ -5,6 +5,7 @@ tags: [python, automation]
 pubDate: 2026-11-26
 draft: false
 portfolioLink: https://abrarshuvo.github.io/loom-to-tasks.html
+canonical: https://abrarshuvo.github.io/how-i-turned-meeting-recordings-into-task-lists.html
 ---
 
 A design agency I worked with recorded every client meeting. Afterwards, one designer rewatched the whole recording and wrote down what the client asked for. I built a Python tool that reads the transcript and turns it into a checked list of tasks, owners, deadlines and decisions, so nobody has to rewatch the call.
