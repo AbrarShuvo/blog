@@ -19,6 +19,10 @@ const blog = defineCollection({
     draft: z.boolean().default(false),
     // URL of the matching portfolio case study or service page.
     portfolioLink: z.string().url().optional(),
+    // Canonical URL for a cross-posted article: when the same article
+    // also lives on the portfolio site, this points Google at the
+    // portfolio page so the ranking signal isn't split.
+    canonical: z.string().url().optional(),
   }),
 });
 
