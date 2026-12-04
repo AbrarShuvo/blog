@@ -474,6 +474,7 @@ a.post-card:hover .read-more .arr { transform: translateX(4px); }
 }
 .cta-box p { margin: 0; }
 .cta-box a { color: #fff; }
+.cta-box .btn-white { color: var(--violet); }
 .cta-box .btns { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
 
 /* Skip link */

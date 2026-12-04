@@ -1,0 +1,25 @@
+# Abrar Zamil — Notes
+
+Blog by Abrar Zamil, a Python developer. He builds Python automations,
+AI tools, data dashboards and websites for small businesses and agencies.
+
+Contact: abrarzamil.dev@gmail.com
+Portfolio: https://abrarshuvo.github.io/
+GitHub: https://github.com/AbrarShuvo
+LinkedIn: https://www.linkedin.com/in/abrar-zamil-shuvo-059b04229
+X: https://x.com/AbrarZamilShuvo
+
+## Articles
+
+- Automating a weekly report that used to take a morning — How to automate a weekly report with Python: one script rebuilds the Lead Tracker dashboard every Monday, so the numbers are ready before work starts.
+  https://blog-eight-blush-29.vercel.app/blog/automating-a-weekly-report-with-python/
+- Automating client onboarding emails with Python — Welcome pack, checklist, tracker entry and follow-ups, from the enquiry-to-tracker pattern.
+  https://blog-eight-blush-29.vercel.app/blog/automating-client-onboarding-emails-with-python/
+- How I stopped leads getting lost in the inbox — A Python tool files new enquiries into the Excel tracker and refreshes the dashboard, so no lead is typed in by hand.
+  https://blog-eight-blush-29.vercel.app/blog/how-i-stopped-leads-getting-lost-in-the-inbox/
+- How I turned meeting recordings into task lists with Python — A Python tool turns a recorded meeting into a checked list of tasks, owners and deadlines.
+  https://blog-eight-blush-29.vercel.app/blog/how-i-turned-meeting-recordings-into-task-lists-with-python/
+- Python automation for agencies — what to automate first — Three kinds of repetitive agency work worth automating first, and how to decide what to build.
+  https://blog-eight-blush-29.vercel.app/blog/python-automation-for-agencies-what-to-automate-first/
+- Python vs Zapier for agency workflows — An honest trade-off on control, custom logic, scale and maintenance, from someone who builds agency tools in Python.
+  https://blog-eight-blush-29.vercel.app/blog/python-vs-zapier-for-agency-workflows/

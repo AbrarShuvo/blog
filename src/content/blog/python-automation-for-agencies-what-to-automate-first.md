@@ -7,7 +7,7 @@ draft: false
 portfolioLink: https://abrarshuvo.github.io/python-automation-for-agencies.html
 ---
 
-If you run an agency, your work arrives as meetings, emails and spreadsheets — and gets handled by hand every week. Small Python tools can take the repetitive parts off your team's plate. The question is where to start.
+If you run an agency, your work arrives as meetings, emails and spreadsheets — and gets handled by hand every week. Small Python tools can take the repetitive parts off your team's plate. That is the idea behind [Python automation for agencies](https://abrarshuvo.github.io/python-automation-for-agencies.html): pick the repetitive work, automate that first, and leave the judgement calls to people. The question is where to start.
 
 Here is how I decide, and the three kinds of work I automate first.
 
