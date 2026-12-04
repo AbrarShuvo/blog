@@ -9,7 +9,7 @@ portfolioLink: https://abrarshuvo.github.io/lead-tracker.html
 
 New business arrived faster than anyone could file it. Enquiries land in an inbox all week. Someone opens each one, copies the details into a spreadsheet and updates it later if it goes anywhere. The copying is dull, it comes in bursts, and in a busy week a lead quietly goes unanswered.
 
-So I built a tool that collects new enquiries from the inbox, files them into one Excel tracker and keeps a weekly dashboard up to date — so no lead is typed in by hand or forgotten.
+So I built a [Python lead tracker](https://abrarshuvo.github.io/lead-tracker.html) that collects new enquiries from the inbox, files them into one Excel tracker and keeps a weekly dashboard up to date — so no lead is typed in by hand or forgotten.
 
 ## Before and after
 
