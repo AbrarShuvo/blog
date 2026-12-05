@@ -3,9 +3,12 @@ title: Automating a weekly report that used to take a morning
 description: "How to automate a weekly report with Python: one script rebuilds the Lead Tracker dashboard every Monday, so the numbers are ready before work starts."
 tags: [python, automation]
 pubDate: 2026-12-01
+updatedDate: 2026-12-05
 draft: false
 portfolioLink: https://abrarshuvo.github.io/data-dashboards.html
 ---
+
+Short answer: one Python script reads the week's rows from the Excel tracker, counts them by status and by day with pandas, and rebuilds a single dashboard page — every Monday, before work starts. No hand-counting, no second copy of the numbers, and three built-in checks (the totals add up, spot-check two leads, compare with last week) before anyone reads it.
 
 Every Monday used to start the same way: open the tracker, count the week, write it up. It was not hard work, but it ate the whole morning — and the numbers were never quite trusted, because they were counted by a tired person in a hurry. This post is how I learned to automate a weekly report with Python, using the same Lead Tracker I already had, so the report builds itself and the morning is free again.
 
@@ -86,6 +89,11 @@ And it does not send the report anywhere by itself. The dashboard is built and c
 Monday morning now looks different. The dashboard is already built when work starts: 40 leads for the week, 24 new, 11 contacted, 5 won, leads per day, the list behind the numbers, and the flags for anything that needs a look. The counting that used to take the morning takes the time it takes to open the page, and the numbers can be traced back to the tracker row they came from.
 
 I trust it because I can check it, and I can check it because the steps are simple: read the tracker, count by status, count per day, list the leads, flag the doubts, write the page. The chain is covered by 156 automated checks, and all of them passed.
+
+## Related reading
+
+- [How I turned meeting recordings into task lists with Python](https://blog-eight-blush-29.vercel.app/blog/how-i-turned-meeting-recordings-into-task-lists-with-python/) — the same idea applied to meetings: record once, let the script do the sorting.
+- [Python automation for agencies — what to automate first](https://blog-eight-blush-29.vercel.app/blog/python-automation-for-agencies-what-to-automate-first/) — how I decide what is worth automating first: the same counting, every week, from the same source.
 
 ## Honest limits
 
