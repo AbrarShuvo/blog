@@ -3,6 +3,7 @@ title: Automating a weekly report that used to take a morning
 description: "How to automate a weekly report with Python: one script rebuilds the Lead Tracker dashboard every Monday, so the numbers are ready before work starts."
 tags: [python, automation]
 pubDate: 2026-12-01
+updatedDate: 2026-12-19
 draft: false
 portfolioLink: https://abrarshuvo.github.io/data-dashboards.html
 ---
@@ -90,3 +91,9 @@ I trust it because I can check it, and I can check it because the steps are simp
 ## Honest limits
 
 One thing to be clear about: everything above was tested on sample leads, not on a real client's week. The sample week behind those numbers was 24 new, 11 contacted, 5 won. A real week will be messier — dates in the wrong format, a lead filed twice, a status someone changed by hand. The checks are there for exactly that week. If the totals stop adding up, or the spot check fails, I will know before the team does — and that is the whole reason the report checks itself.
+
+## Related reading
+
+- [How I stopped leads getting lost in the inbox](https://blog-eight-blush-29.vercel.app/blog/how-i-stopped-leads-getting-lost-in-the-inbox/) — where the tracker rows come from in the first place.
+- [How I turned meeting recordings into task lists with Python](https://blog-eight-blush-29.vercel.app/blog/how-i-turned-meeting-recordings-into-task-lists-with-python/) — the same idea applied to meetings instead of spreadsheets.
+- [Mistral's small models are the news I actually care about](https://blog-eight-blush-29.vercel.app/blog/mistral-small-models/) — why cheap, small AI models matter for tools like these.
