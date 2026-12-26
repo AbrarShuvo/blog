@@ -1,17 +1,20 @@
 ---
-title: "Meta Muse Video 2: what cheap AI video changes for a small creator"
-description: "Meta released Muse Video 2 on December 16, with 30-second clips at a reported $0.08 per second. I make Reels for my projects. Here is what this changes, and what it does not."
+title: "Meta Muse Video 2: cheap AI video for small creators"
+description: "Meta released Muse Video 2 on December 16, with 30-second clips at a reported $0.08 per second. What it changes for a small creator, and what it does not."
 pubDate: 2026-12-26
-video: "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-01.mp4"
-videoCaption: "Meta's official Muse Video 2 demo, from the Meta Newsroom announcement (16 Dec 2026)."
 tags: ["AI video", "content", "building in public"]
 cover: /og-meta-muse-video-2.png
 draft: false
 ---
 
-![Meta Muse Video 2: what cheap AI video changes for a small creator](/og-meta-muse-video-2.png)
+![Meta Muse Video 2: cheap AI video for small creators](/og-meta-muse-video-2.png)
 
 Meta released Muse Video 2 on December 16. It is their second-generation video model. It makes clips up to 30 seconds, and the reported API price is $0.08 per second.
+
+
+<video controls preload="metadata" style="width:100%;border-radius:12px" src="https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-01.mp4"></video>
+
+*Meta's official Muse Video 2 demo, from the Meta Newsroom announcement (16 Dec 2026).*
 
 Let me do the maths the way a small creator does. A 30-second clip at that price is about $2.40. A 10-second clip is about 80 cents. That is not free, but it is cheap enough to experiment without thinking twice.
 
